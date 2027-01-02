@@ -14,6 +14,7 @@ Hobart Pool Builders (https://hobartpoolbuilders.com.au/) is a free referral and
 - https://hobartpoolbuilders.com.au/ — Homepage and quote form
 - https://hobartpoolbuilders.com.au/pool-types/ — Pool types
 - https://hobartpoolbuilders.com.au/pool-costs/ — Pool costs
+- https://hobartpoolbuilders.com.au/pool-cost-calculator/ — Pool cost calculator: estimated price range from published Australian cost guides (estimate only)
 - https://hobartpoolbuilders.com.au/tas-pool-fencing-approvals/ — TAS fencing & approvals
 - https://hobartpoolbuilders.com.au/pool-builders-sandy-bay/ — Pool builders in Sandy Bay
 - https://hobartpoolbuilders.com.au/pool-builders-kingston/ — Pool builders in Kingston
